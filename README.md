@@ -55,6 +55,7 @@ To address this need, I've curated a selection of my preferred websites for honi
 - Demoqa: http://demoqa.com/ (web)
 - Compendiumdev.co.uk: https://compendiumdev.co.uk/ (web)
 - React shopping cart: https://github.com/nadvolod/react-shopping-cart (React JS)
+- GoodDeal demo store: https://delta-qa.com/playground/ (web UI, example tests in 6 languages)
 
 These websites offer diverse features and functionalities, which collectively provide a comprehensive platform for enhancing various aspects of automation skills.
 Updating it Further More. 🚀
